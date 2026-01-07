@@ -1,0 +1,13 @@
+
+{
+  "alice": {
+    "login_time": "09:00",
+    "avg_files_accessed": 10,
+    "remote_access": false
+  },
+  "bob": {
+    "login_time": "10:00",
+    "avg_files_accessed": 5,
+    "remote_access": false
+  }
+}
